@@ -1,11 +1,11 @@
-# OracleLens 🔍
+# OracleLens
 ### An Object-Oriented Oracle Database Terminal Explorer
 
 OracleLens is a Python-based command-line application designed to make exploring Oracle Database easier and more intuitive. It provides an interactive terminal interface for inspecting database metadata, understanding schema structures, and browsing table data without writing repetitive SQL queries for every operation.
 
 Built to work with **Oracle Database 23ai**, OracleLens combines a lightweight Python CLI with a Docker-based database environment, making it easy for developers and students to set up, connect to, and explore an Oracle database.
 
-## ✨ Features
+## Features
 
 - **Database Connection:** Connect to an Oracle database using environment-based configuration.
 - **Schema Exploration:** List and search database tables and views.
@@ -19,15 +19,15 @@ Built to work with **Oracle Database 23ai**, OracleLens combines a lightweight P
 - **User & Privilege Inspection:** View database users, account information, roles, and system privileges.
 - **Interactive CLI:** Access database exploration commands through a simple terminal interface.
 
-## 🛠️ Technologies
+## Technologies
 
 - Python 3.12+
-- Oracle Database 23ai
+- Oracle Database 23ai [Source](https://github.com/abdo1819/CCE-422-course-data)
 - Docker & Docker Compose
 - Oracle SQL / SQL*Plus
 - Python Oracle Database Driver
 
-## 🐳 Setting Up Oracle Database 23ai with Docker
+## Setting Up Oracle Database 23ai with Docker
 
 OracleLens can be used with an existing Oracle Database instance. If you don't have one, you can create a local Oracle 23ai environment using Docker Compose.
 
@@ -105,7 +105,7 @@ These values assume the Docker Compose configuration maps host port `8521` to th
 
 You can also connect using VS Code with the Oracle SQL Developer extension by creating a connection with the same details.
 
-## 🚀 Installing OracleLens
+## Installing OracleLens
 
 ### Prerequisites
 
@@ -194,7 +194,7 @@ python -m oraclelens.main
 
 If the database connection succeeds, OracleLens opens its interactive command prompt.
 
-## 💻 Command Reference
+## Command Reference
 
 Once OracleLens is running, use the following commands to explore your database.
 
@@ -222,7 +222,7 @@ Once OracleLens is running, use the following commands to explore your database.
 
 **Note:** Metadata visibility depends on the connected Oracle account and its privileges. Some commands may return empty results or permission errors if the account does not have access to the relevant metadata.
 
-## 🗄️ Database Persistence & Management
+## Database Persistence & Management
 
 The Oracle database data is persisted using a Docker volume named `oracle_data`, allowing database files to survive container restarts and removal of the container.
 
@@ -237,10 +237,9 @@ docker-compose down
 ```bash
 docker-compose down -v
 ```
+The second command permanently removes the Docker volume and its stored database data.
 
-⚠️ The second command permanently removes the Docker volume and its stored database data.
-
-## 🔐 Security Notes
+## Security Notes
 
 - The default `SYS` and `SYSTEM` password in the example Docker configuration is `SysPassword1`.
 - Change default credentials before using the database in any production or exposed environment.
@@ -248,20 +247,3 @@ docker-compose down -v
 - Create a dedicated database user/schema for your application and development work.
 - Store credentials in environment variables rather than hardcoding them.
 - Grant only the database privileges required by your application.
-
-## Additional Resources
-
-
-- [Oracle Database 23ai](https://github.com/abdo1819/CCE-422-course-data)
-
-- [Python-oracledb Documentation](https://python-oracledb.readthedocs.io/)
-
-## 👩‍💻 Author
-
-**Omnia Ayman**
-
-- GitHub: [@omnianasa](https://github.com/omnianasa)
-
----
-
-**OracleLens — Explore your Oracle Database, one command at a time.** 🔍
