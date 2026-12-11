@@ -9,7 +9,7 @@ Built to work with **Oracle Database 23ai**, OracleLens combines a lightweight P
 
 Want to see OracleLens in action?
 
-Watch the [OracleLens Demo Video](https://docs.google.com/document/d/1-lr64EXfjz05lwuZDBGoz4QS9nMu9tV2zdCsP_KA0Yw/edit?usp=sharing) to see how to launch OracleLens, connect to Oracle Database 23ai, and explore database metadata directly from your terminal.
+Watch the [OracleLens Demo Video](https://drive.google.com/file/d/1b-PsKB2pRSnGwe6Ax1fZR-QeSY6hlTId/view?usp=sharing) to see how to launch OracleLens, connect to Oracle Database 23ai, and explore database metadata directly from your terminal.
 
 ## Features
 
