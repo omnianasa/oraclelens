@@ -5,6 +5,12 @@ OracleLens is a Python-based command-line application designed to make exploring
 
 Built to work with **Oracle Database 23ai**, OracleLens combines a lightweight Python CLI with a Docker-based database environment, making it easy for developers and students to set up, connect to, and explore an Oracle database.
 
+## Demo
+
+Want to see OracleLens in action?
+
+Watch the [OracleLens Demo Video](https://docs.google.com/document/d/1-lr64EXfjz05lwuZDBGoz4QS9nMu9tV2zdCsP_KA0Yw/edit?usp=sharing) to see how to launch OracleLens, connect to Oracle Database 23ai, and explore database metadata directly from your terminal.
+
 ## Features
 
 - **Database Connection:** Connect to an Oracle database using environment-based configuration.
